@@ -1,0 +1,10 @@
+{
+    "languageConfigPath": "Assets/Scripts/GameFramework/Editor/LanguageAPI/LocaleKeys.xlsx",
+    "selectedLanguages": [
+        "英文"
+    ],
+    "inputText": "你好，世界！",
+    "outputText": "【英文】:\r\nHello, World!\r\n\r\n【日语】:\r\nこんにちは、世界！\r\n\r\n【德语】:\r\nHallo, Welt!\r\n\r\n",
+    "saveMode": 2,
+    "excelPath": "E:/Project/Unity/Test/Assets/3Part/LanguageAPI/Editor/Test.xlsx"
+}

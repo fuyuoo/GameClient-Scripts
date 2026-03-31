@@ -1,0 +1,172 @@
+{
+  "ProductCodeName": "LightFramework",
+  "ProductName": "轻量级框架",
+  "MajorVersion": 1,
+  "AppVersion": 0,
+  "MinorVersion": 0,
+  "PatchVersion": 0,
+  "ResModeType": "Package",
+  "ResURL": "http://10.12.1.50:280/work/",
+  "DefaultServer": "http://10.12.24.138:8012/api/director/getdirector",
+  "SvnVersion": 0,
+  "Platforms": [
+    {
+      "Name": "iOS",
+      "Channels": [
+        {
+          "Desc": "自定义 iOS 渠道: ChannelType",
+          "Name": "iOSCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameframe",
+          "IsActive": false
+        },
+        {
+          "Desc": "海外 iOS 渠道: ChannelType",
+          "Name": "iOSHW",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameforeign",
+          "IsActive": false
+        },
+        {
+          "Desc": "国内 iOS 渠道: ChannelType",
+          "Name": "iOSCN",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameframe",
+          "IsActive": false
+        }
+      ]
+    },
+    {
+      "Name": "Android",
+      "Channels": [
+        {
+          "Desc": "自定义 Android 渠道: ChannelType",
+          "Name": "AndroidCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.custom",
+          "IsActive": true
+        },
+        {
+          "Desc": "海外 Android 渠道: ChannelType",
+          "Name": "AndroidHW",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameforeign",
+          "IsActive": true
+        },
+        {
+          "Desc": "海外 Android 渠道: ChannelType",
+          "Name": "AndroidCN",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameframe",
+          "IsActive": false
+        }
+      ]
+    },
+    {
+      "Name": "HarmonyOS",
+      "Channels": [
+        {
+          "Desc": "自定义 OpenHarmony 渠道: ChannelType",
+          "Name": "HarmonyOSCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.minigameframe.debug",
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "Name": "Window",
+      "Channels": [
+        {
+          "Desc": "Window商店, 渠道名称: ChannelType",
+          "Name": "WindowStore",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.windowstore",
+          "IsActive": true
+        },
+        {
+          "Desc": "Window自定义, 渠道名称: ChannelType",
+          "Name": "WindowCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.windowcustom",
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "Name": "MacOS",
+      "Channels": [
+        {
+          "Desc": "苹果商店, 渠道名称: ChannelType",
+          "Name": "MacOSCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.macstore",
+          "IsActive": true
+        },
+        {
+          "Desc": "苹果商店, 渠道名称: ChannelType",
+          "Name": "MacOSStore",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.macstore",
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "Name": "WebGL",
+      "Channels": [
+        {
+          "Desc": "WebGL微信, 渠道名称: ChannelType",
+          "Name": "WebGLWeiChatCN",
+          "ExtraParam": "conf/devtest/private.wx7717a9d608991c1e",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.weichatcn",
+          "IsActive": true
+        },
+        {
+          "Desc": "WebGL微信, 渠道名称: ChannelType",
+          "Name": "WebGLWeiChatHW",
+          "ExtraParam": "conf/devtest/private.wx7717a9d608991c1e",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.weichathw",
+          "IsActive": true
+        },
+        {
+          "Desc": "WebGL抖音, 渠道名称: ChannelType",
+          "Name": "WebGLDouYinCN",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.douyincn",
+          "IsActive": true
+        },
+        {
+          "Desc": "WebGL抖音, 渠道名称: ChannelType",
+          "Name": "WebGLDouYinHW",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.douyinhw",
+          "IsActive": true
+        },
+        {
+          "Desc": "WebGL网页, 渠道名称: ChannelType",
+          "Name": "WebGLCustom",
+          "ExtraParam": "",
+          "IsFortify": false,
+          "BundleId": "com.cyou.projectframe.webglcustom",
+          "IsActive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+    "name": "GameFramework.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:57f49d8830964e342b52c811066c4720",
+        "GUID:e12dd954b4a3e0c4aaaaf050c899c088",
+        "GUID:3145516eb9c9ab2449388df68fcc3598",
+        "GUID:2373f786d14518f44b0f475db77ba4de",
+        "GUID:a712b96a14527154dbcb59fd86f51639"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
