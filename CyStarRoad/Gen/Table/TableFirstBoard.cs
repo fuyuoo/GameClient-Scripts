@@ -8,8 +8,6 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-using HotFix_Project;
-
 namespace Game.Core
 {
     using System.Collections.Generic;

@@ -172,7 +172,7 @@ namespace Game.Core
     public class CE_Board_CellChange : BaseGameEvent
     {
         public static readonly int ID = GetEventID();
-        public UnityEngine.Vector2Int Position;
+        public UnityEngine.Vector2 Position;
     }
 
     #endregion

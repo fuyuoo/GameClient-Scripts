@@ -9,6 +9,12 @@ namespace HotFix_Project
     /// </summary>
     public interface ISlot
     {
-        // 待 Slot 开发时补充
+        // 只读属性（供 BuildSaveData 序列化）
+        int ItemId { get; }
+        int Type { get; }
+        int CurrentStack { get; }
+
+        // 统一初始化入口
+        void Init(SlotInitData data);
     }
 }

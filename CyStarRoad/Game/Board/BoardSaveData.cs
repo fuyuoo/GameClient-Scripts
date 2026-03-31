@@ -12,7 +12,9 @@ namespace HotFix_Project
     {
         public int X;
         public int Y;
-        // Slot 开发后在此扩充运行时字段（如 itemId、currentStack 等）
+        public int ItemId;
+        public int Type;
+        public int CurrentStack;
     }
 
     [Serializable]

@@ -15,7 +15,7 @@ namespace Game.Core
     public partial class TableUILogicManager
     {
         public static readonly string TName="UILogicManager.bytes";
-        private static readonly string Md5Recorder = "75aa0b96318299d3d705d9ec5ab259da";
+        private static readonly string Md5Recorder = "e53e4ffd216ad1ba92bae8228ffad2e0";
         public void Deserialize(System.IO.BinaryReader bytes)
         {
             string dataMD5 = bytes.ReadString();
@@ -62,7 +62,7 @@ namespace Game.Core
             return null;
         }
 
-        static Dictionary<string, TableUILogicManager> UINameMap = new Dictionary<string, TableUILogicManager>(176);
+        static Dictionary<string, TableUILogicManager> UINameMap = new Dictionary<string, TableUILogicManager>(160);
 
         /// <summary>
         /// UI名称
